@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Sustentável - Proteja o Futuro</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main>
+
+        <!-- INÍCIO -->
+        <div class="passo ativo" id="passo-0">
+            <h1>Agro Sustentável</h1>
+            <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?q=80&w=800" alt="Fazenda Sustentável">
+            <p>
+                Sua família possui uma pequena propriedade rural. O solo está se degradando, o rio está poluído e a seca ameaça a colheita. 
+                Você, um jovem agricultor, precisa tomar decisões importantes para tornar a fazenda sustentável e proteger o meio ambiente.
+            </p>
+
+            <button class="btn-proximo" data-proximo="1">Tentar vender a terra e sair</button>
+            <button class="btn-proximo" data-proximo="2">Buscar ajuda técnica e implementar práticas sustentáveis</button>
+        </div>
+
+        <!-- FUGA -->
+        <div class="passo" id="passo-1">
+            <p>
+                Você tenta vender a terra, mas descobre que empresas mineradoras querem desmatar a região. 
+                Dois especialistas aparecem para te ajudar:
+            </p>
+            <p><strong>Eng. Agrônoma Ana:</strong> “Podemos recuperar o solo!”<br>
+               <strong>Seu Zé (agricultor tradicional):</strong> “Vamos plantar de qualquer jeito antes que seja tarde.”</p>
+
+            <button class="btn-proximo" data-proximo="3">Seguir a Eng. Ana</button>
+            <button class="btn-proximo" data-proximo="4">Seguir o Seu Zé</button>
+        </div>
+
+        <!-- AJUDA -->
+        <div class="passo" id="passo-2">
+            <p>
+                Você decide ficar e melhorar a propriedade. 
+                A comunidade rural está dividida sobre as melhores práticas.
+            </p>
+
+            <button class="btn-proximo" data-proximo="5">Fazer rotação de culturas e plantar árvores</button>
+            <button class="btn-proximo" data-proximo="6">Investigar a poluição do rio</button>
+        </div>
+
+        <!-- ANA -->
+        <div class="passo" id="passo-3">
+            <p>
+                A Eng. Ana te ensina sobre agroecologia. Vocês chegam a uma encruzilhada:
+            </p>
+
+            <button class="btn-proximo" data-proximo="7">Criar sistema de irrigação sustentável</button>
+            <button class="btn-proximo" data-proximo="8">Fazer compostagem e adubo orgânico</button>
+        </div>
+
+        <!-- ZÉ -->
+        <div class="passo" id="passo-4">
+            <p>
+                Seu Zé quer plantar o mais rápido possível. Vocês descobrem que o solo está muito pobre e precisa de recuperação.
+            </p>
+
+            <button class="btn-proximo" data-proximo="9">Plantar sem preparo do solo</button>
+            <button class="btn-proximo" data-proximo="7">Adotar técnicas de conservação do solo</button>
+        </div>
+
+        <!-- ROTAÇÃO -->
+        <div class="passo" id="passo-5">
+            <p>
+                A rotação de culturas está dando resultado, mas uma praga aparece. 
+                Você precisa decidir rápido:
+            </p>
+
+            <button class="btn-proximo" data-proximo="8">Usar controle biológico</button>
+            <button class="btn-proximo" data-proximo="9">Usar agrotóxico</button>
+        </div>
+
+        <!-- RIO -->
+        <div class="passo" id="passo-6">
+            <p>
+                No rio você encontra uma fábrica despejando resíduos. 
+                Um representante da empresa tenta te convencer a ficar quieto.
+            </p>
+
+            <button class="btn-proximo" data-proximo="10">Denunciar a poluição</button>
+            <button class="btn-proximo" data-proximo="7">Aceitar acordo e não denunciar</button>
+        </div>
+
+        <!-- PRÁTICAS -->
+        <div class="passo" id="passo-7">
+            <p>
+                Suas ações estão melhorando a fazenda. Agora é hora de decidir o futuro:
+            </p>
+
+            <button class="btn-proximo" data-proximo="8">Investir em agrofloresta e educação ambiental</button>
+            <button class="btn-proximo" data-proximo="9">Focar apenas na produção imediata</button>
+        </div>
+
+        <!-- FINAL BOM -->
+        <div class="passo" id="passo-8">
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?q=80&w=800" alt="Fazenda Verde">
+            <p>
+                Parabéns! Sua fazenda se tornou um modelo de agricultura sustentável. 
+                O solo está saudável, o rio limpo e a comunidade aprendeu com seu exemplo.<br><br>
+                <strong>FIM BOM - Herói do Agro Sustentável 🌱</strong>
+            </p>
+        </div>
+
+        <!-- FINAL NEUTRO -->
+        <div class="passo" id="passo-9">
+            <img src="https://images.unsplash.com/photo-1500937386664-56d1df7c3e6b?q=80&w=800" alt="Fazenda Média">
+            <p>
+                Você conseguiu melhorar parte da propriedade, mas ainda há desafios ambientais. 
+                A luta pela sustentabilidade continua.<br><br>
+                <strong>FIM NEUTRO</strong>
+            </p>
+        </div>
+
+        <!-- FINAL RUIM -->
+        <div class="passo" id="passo-10">
+            <img src="https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?q=80&w=800" alt="Terra Degradada">
+            <p>
+                Suas escolhas não foram suficientes. O solo se esgotou, o rio ficou poluído e a fazenda entrou em crise.<br><br>
+                <strong>FIM RUIM - A Perda da Terra</strong>
+            </p>
+        </div>
+
+    </main>
+
+    <script>
+        document.querySelectorAll('.btn-proximo').forEach(button => {
+            button.addEventListener('click', () => {
+                const proximo = button.getAttribute('data-proximo');
+                
+                document.querySelectorAll('.passo').forEach(passo => {
+                    passo.classList.remove('ativo');
+                });
+                
+                document.getElementById(`passo-${proximo}`).classList.add('ativo');
+            });
+        });
+    </script>
+</body>
+</html>
